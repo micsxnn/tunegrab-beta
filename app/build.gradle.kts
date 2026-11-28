@@ -18,7 +18,8 @@ android {
         applicationId = "com.tunegrab.app"
         applicationIdSuffix = ".beta"
         minSdk = 24
-        targetSdk = 34
+        // v0.24.0: Compose M3 Expressive + edge-to-edge/predictive back do Android 15.
+        targetSdk = 35
         versionCode = 101
         versionName = "0.23.1-beta"
 
@@ -161,6 +162,10 @@ dependencies {
     implementation("androidx.compose.ui:ui-graphics")
     implementation("androidx.compose.ui:ui-tooling-preview")
     implementation("androidx.compose.material3:material3")
+    // M3 Expressive (ButtonGroup, SplitButton, WavyProgressIndicator, etc.).
+    // Versão fixa: BOM 2026.06.01 ainda resolve M3 1.4.x (sem as APIs novas).
+    implementation("androidx.compose.material3:material3:1.5.0-alpha29")
+    implementation("androidx.compose.material:material-icons-extended")
     implementation("androidx.activity:activity-compose:1.9.1")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.4")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.4")
