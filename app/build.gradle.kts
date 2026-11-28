@@ -20,8 +20,8 @@ android {
         minSdk = 24
         // v0.24.0: Compose M3 Expressive + edge-to-edge/predictive back do Android 15.
         targetSdk = 35
-        versionCode = 101
-        versionName = "0.23.1-beta"
+        versionCode = 103
+        versionName = "0.24.0-beta"
 
         // Chave de API do YouTube Data API (para busca integrada)
         // Substitua "" pelo seu valor durante o build ou use flavor dimensions
