@@ -11,3 +11,6 @@ build/
 # Python (gerador da arte animada)
 __pycache__/
 *.pyc
+
+# Contexto local da conversa com o agente
+CONTEXT.md
